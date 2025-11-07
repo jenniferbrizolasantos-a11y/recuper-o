@@ -1,0 +1,7 @@
+num = 101  # Inicializa o contador
+
+while True:
+    if num % 7 == 0 and num % 3 == 0:
+        print(f"O primeiro número acima de 100 divisível por 7 e por 3 é: {num}")
+        break
+    num += 1  
