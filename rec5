@@ -1,0 +1,6 @@
+sku = "PRD-004-A-v2"
+
+# Remover hífens e converter para maiúsculas
+sku_formatado = sku.replace("-", "").upper()
+
+print(f"SKU formatado: {sku_formatado}")
